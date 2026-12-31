@@ -1,0 +1,22 @@
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/statements.py
+!/review.py
+!/broker.py
+!/test_review.py
+!/Review.command
+
+# Private data, even if copied inside this code repository.
+statements/
+payslips/
+private/
+*.pdf
+*.csv
+*.xlsx
+*.html
+*.json
+.env*
+!/finance.py
+!/test_finance.py
